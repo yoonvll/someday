@@ -18,24 +18,6 @@
     "record": ""
   },
   {
-    "title": "나만의 프로젝트 완성하기",
-    "folder": "2027 Bucket List",
-    "description": "평소 생각했던 아이디어를 직접 만들어보기.",
-    "imageUrl": "",
-    "isCompleted": false,
-    "completedDate": "",
-    "record": ""
-  },
-  {
-    "title": "한 달 동안 운동 꾸준히 하기",
-    "folder": "2027 Bucket List",
-    "description": "하루 20분이라도 꾸준히 움직이기.",
-    "imageUrl": "",
-    "isCompleted": false,
-    "completedDate": "",
-    "record": ""
-  },
-  {
     "title": "좋아하는 가수의 콘서트 가기",
     "folder": "2027 Bucket List",
     "description": "",
@@ -60,51 +42,6 @@
     "imageUrl": "",
     "isCompleted": false,
     "completedDate": "",
-    "record": ""
-  },
-  {
-    "title": "나만의 플레이리스트 만들기",
-    "folder": "2027 Bucket List",
-    "description": "",
-    "imageUrl": "",
-    "isCompleted": false,
-    "completedDate": "",
-    "record": ""
-  },
-  {
-    "title": "한 달 동안 일기 쓰기",
-    "folder": "2027 Bucket List",
-    "description": "매일 기억하고 싶은 순간을 한 줄씩 남기기.",
-    "imageUrl": "",
-    "isCompleted": false,
-    "completedDate": "",
-    "record": ""
-  },
-  {
-    "title": "별이 쏟아지는 밤하늘 보기",
-    "folder": "2027 Bucket List",
-    "description": "도시를 벗어나 별이 잘 보이는 곳 찾아가기.",
-    "imageUrl": "",
-    "isCompleted": false,
-    "completedDate": "",
-    "record": ""
-  },
-  {
-    "title": "새로운 취미 시작하기",
-    "folder": "2027 Bucket List",
-    "description": "",
-    "imageUrl": "",
-    "isCompleted": true,
-    "completedDate": "2027.01.03",
-    "record": ""
-  },
-  {
-    "title": "혼자 영화관 가기",
-    "folder": "2027 Bucket List",
-    "description": "",
-    "imageUrl": "",
-    "isCompleted": true,
-    "completedDate": "2027.01.08",
     "record": ""
   },
   {
